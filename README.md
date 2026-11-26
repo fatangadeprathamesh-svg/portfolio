@@ -1,4 +1,4 @@
-# Netflix-Inspired Personal Developer Portfolio
+# Personal Developer Portfolio
 
 A cinematic, dark-themed personal portfolio website built for **Prathamesh Fatangade**. Inspired by Netflix's streaming interface and modern developer portfolio showcases, this website combines visual storytelling with developer-focused sections.
 

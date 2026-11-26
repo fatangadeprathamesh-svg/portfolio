@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
         "Integrated performance analytics: Win Rate, Profit Factor, and Sharpe Ratio"
       ],
       github: "https://github.com/fatangadeprathamesh-svg",
-      demo: "#markets"
+      demo: "#projects"
     },
     {
       title: "Autonomous Object Following Robot",
@@ -220,9 +220,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // Dynamic Role Rotation
     const introRoles = [
       "Edge AI & Robotics Researcher",
-      "Quantitative Financial Trader (NSE / BSE & FX)",
+      "Full-Stack & Systems Developer",
       "M.Sc. Computer Science Post-Graduate",
-      "Autonomous IoT & Systems Engineer"
+      "Autonomous IoT & Embedded Engineer"
     ];
     let currentRoleIdx = 0;
     const roleInterval = setInterval(() => {
@@ -349,7 +349,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } else if (progress < 55) {
           loaderStatusText.textContent = "Calibrating Neural Vision & Edge AI...";
         } else if (progress < 80) {
-          loaderStatusText.textContent = "Synchronizing Market Telemetry & Code...";
+          loaderStatusText.textContent = "Synchronizing Intelligent Systems & Code...";
         } else if (progress < 100) {
           loaderStatusText.textContent = "Systems Optimized & Verified...";
         } else {
@@ -962,19 +962,19 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
     }
 
-    // 2. Stock Market & Forex Trading
-    if (q.includes('stock') || q.includes('trade') || q.includes('trading') || q.includes('forex') || q.includes('market') || q.includes('nse') || q.includes('bse') || q.includes('risk') || q.includes('equity') || q.includes('currency') || q.includes('trader')) {
+    // 2. Data Science & Systems Engineering
+    if (q.includes('stock') || q.includes('trade') || q.includes('trading') || q.includes('forex') || q.includes('market') || q.includes('data science') || q.includes('analytics')) {
       return `
-        <p>📈 <strong>4+ Years Financial Market Experience:</strong></p>
-        <p>Prathamesh has been an active, disciplined quantitative &amp; discretionary market trader for over <strong>4 years</strong>:</p>
+        <p>📊 <strong>Data Science &amp; Algorithmic Systems:</strong></p>
+        <p>Prathamesh focuses heavily on scientific data modeling, algorithm optimization, and quantitative backtesting in Python:</p>
         <ul>
-          <li><strong>Indian Equities:</strong> Trades NSE &amp; BSE large-caps, mid-caps, and index derivatives using multi-timeframe price action and Market Structure Shifts (MSS).</li>
-          <li><strong>Global Forex:</strong> Active participant in major currency pairs (EUR/USD, GBP/USD, USD/JPY) with session timing analysis (London/NY overlap).</li>
-          <li><strong>Risk Management:</strong> Strict <strong>1:2+ Risk-to-Reward ratio</strong> and maximum 1-2% account capital risk per position.</li>
-          <li><strong>Quantitative Edge:</strong> Builds custom Python data analysis and backtesting scripts (Pandas, NumPy) to evaluate trading strategies.</li>
+          <li><strong>Data Modeling:</strong> Efficient time-series processing and analytics using NumPy, Pandas, and SciPy.</li>
+          <li><strong>Quantitative Engines:</strong> Strategy simulation, automated signal detection, and Monte Carlo risk evaluation.</li>
+          <li><strong>Edge Computing:</strong> Quantized CNNs and sensor telemetry pipelines on embedded microcomputers.</li>
         </ul>
         <div class="chat-actions-row">
-          <a href="#markets" class="chat-action-btn" onclick="toggleChatbot(false)"><i class="fas fa-chart-line"></i> View Markets Section</a>
+          <a href="#projects" class="chat-action-btn" onclick="toggleChatbot(false)"><i class="fas fa-laptop-code"></i> View Projects</a>
+          <a href="#skills" class="chat-action-btn" onclick="toggleChatbot(false)"><i class="fas fa-microchip"></i> View Skills</a>
         </div>
       `;
     }
@@ -1002,7 +1002,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <li><strong>Languages:</strong> Python, JavaScript (ES6+), C/C++, SQL</li>
           <li><strong>Robotics &amp; AI:</strong> Edge AI, OpenCV, CNN Object/Disease Detection, Raspberry Pi 4B, ESP32, Sensor Telemetry</li>
           <li><strong>Web &amp; Databases:</strong> HTML5, CSS3, JavaScript, Flask, NoSQL (MongoDB), Relational SQL</li>
-          <li><strong>Trading &amp; Analytics:</strong> Price Action, Technical Analysis, Quantitative Python Backtesting (Pandas, NumPy), Risk Modeling</li>
+          <li><strong>Data Science &amp; Analytics:</strong> Statistical Modeling, Quantitative Python (Pandas, NumPy), Algorithm Design</li>
           <li><strong>Developer Tools:</strong> Git, GitHub, Linux / Shell, VS Code, Cloud Security Essentials</li>
         </ul>
         <div class="chat-actions-row">
@@ -1067,7 +1067,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       return `
         <p>📄 <strong>Resume Generation Triggered!</strong></p>
-        <p>I've triggered Prathamesh's clean, printable resume download with his complete academic, research, and 4-year trading history.</p>
+        <p>I've triggered Prathamesh's clean, printable resume download with his complete academic, research, and technical project history.</p>
         <p>If the download didn't start automatically, click below:</p>
         <div class="chat-actions-row">
           <button type="button" class="chat-action-btn" onclick="triggerResumeDownload()"><i class="fas fa-download"></i> Download Resume</button>
@@ -1078,7 +1078,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // 9. Greetings & Polite Responses
     if (q === 'hi' || q === 'hello' || q === 'hey' || q.startsWith('hi ') || q.startsWith('hello ') || q === 'sup' || q === 'good morning' || q === 'good evening') {
       return `
-        <p>Hello there! 👋 Glad to have you here. I'm Prathamesh's AI assistant. Ask me anything about his published research paper, 4+ years of stock and forex trading experience, technical skills, or education at MIT ACSC Pune!</p>
+        <p>Hello there! 👋 Glad to have you here. I'm Prathamesh's AI assistant. Ask me anything about his published research paper, software development projects, technical skills, or education at MIT ACSC Pune!</p>
       `;
     }
 
@@ -1093,7 +1093,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <p>I am <strong>Prathamesh AI</strong>, a custom intelligent assistant built for this portfolio website. I can guide you through:</p>
         <ul>
           <li>His <strong>IJIRT Research Paper</strong> on Smart Agriculture Robotics</li>
-          <li>His <strong>4+ Years of Financial Trading</strong> in Indian Stocks &amp; Forex</li>
+          <li>His <strong>Featured Projects</strong> across Edge AI, Data Systems &amp; Web Tech</li>
           <li>His <strong>M.Sc. Computer Science</strong> education at MIT ACSC Pune</li>
           <li>His technical skills, projects, and verified contact channels!</li>
         </ul>
@@ -1105,12 +1105,11 @@ document.addEventListener('DOMContentLoaded', () => {
       <p>I'm not quite sure about that specific query, but I can definitely help you with:</p>
       <ul>
         <li><strong>Research Paper:</strong> Published in IJIRT (ISSN 2349-6002, IF 8.412)</li>
-        <li><strong>Trading:</strong> 4+ years in Indian Equities (NSE/BSE) &amp; Forex</li>
         <li><strong>Education:</strong> M.Sc. CS at MIT ACSC Pune</li>
         <li><strong>Projects &amp; Skills:</strong> Python, AI Robotics, Web Tech</li>
         <li><strong>Contact:</strong> fatangadeprathamesh@gmail.com</li>
       </ul>
-      <p class="chat-msg-hint">Try clicking one of the quick chips above or asking about his research or trading!</p>
+      <p class="chat-msg-hint">Try clicking one of the quick chips above or asking about his research or projects!</p>
     `;
   }
 
@@ -1447,7 +1446,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <h3 class="empty-state-title">No Reviews Yet</h3>
           <p class="empty-state-desc">
-            Are you exploring my portfolio or have we collaborated on software engineering, robotics, or market trading? Your feedback means a lot!
+            Are you exploring my portfolio or have we collaborated on software engineering, robotics, or research? Your feedback means a lot!
           </p>
           <button type="button" class="btn btn-primary" id="emptyStateReviewBtn">
             <i class="fas fa-pen"></i> Be the First to Leave a Review

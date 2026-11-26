@@ -1043,7 +1043,7 @@ body {
 .hero-content {
   position: relative;
   z-index: 1;
-  max-width: 650px;
+  max-width: 860px;
   transition: transform 0.2s ease-out;
 }
 
